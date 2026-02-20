@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Red Vox{% endblock %}
+{% block content %}
+    <h1 class="hero p-3 mb-4">Discografía</h1>
+
+    <div class="row">
+        {% for album in albums %}
+            <div class="col-md-4 mb-4">
+                <div class="card dark-card h-100">
+                    {% if album.image %}
+                        <img src="{{ url_for('static', filename=album.image) }}" class="card-img-top"
+                             alt="{{ album.name }}">
+                    {% endif %}
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">{{ album.name }}</h5>
+                        <p class="card-text">Canciones: {{ album.canciones|length }}</p>
+
+                        <div class="mt-auto">
+                            <button class="btn btn-outline-danger" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#songs-{{ album.albumid }}">Ver canciones
+                            </button>
+                            <div class="collapse mt-3" id="songs-{{ album.albumid }}">
+                                <ul class="list-group">
+                                    {% for c in album.canciones %}
+                                        <li class="list-group-item dark-card">{{ loop.index }}. {{ c.songname }}</li>
+                                    {% else %}
+                                        <li class="list-group-item">No hay canciones registradas.</li>
+                                    {% endfor %}
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        {% else %}
+            <p>No hay álbumes aún.</p>
+        {% endfor %}
+    </div>
+{% endblock %}

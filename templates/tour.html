@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Red Vox{% endblock %}
+{% block content %}
+    <h1 class="hero p-3 mb-4">Fechas de Tour</h1>
+
+    {% if fechas %}
+        <div class="list-group">
+            {% for f in fechas %}
+                <div class="list-group-item dark-card d-flex justify-content-between align-items-center">
+                    <div>
+                        <strong>{{ f.date }}</strong> — {{ f.city }}<br>
+                        <small>{{ f.venue }}</small>
+                    </div>
+                    <div class="text-end">
+                        {% if f.tickets %}
+                            <a href="{{ f.tickets }}" target="_blank" class="btn btn-outline-danger">Entradas</a>
+                        {% else %}
+                            <span class="text-muted small">Próximamente</span>
+                        {% endif %}
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p>No hay fechas programadas por ahora.</p>
+    {% endif %}
+{% endblock %}

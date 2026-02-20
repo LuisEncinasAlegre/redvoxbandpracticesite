@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Red Vox{% endblock %}
+{% block content %}
+    <div class="hero p-4 mb-4 rounded">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h1 class="mb-1">Bienvenidos a Red Vox</h1>
+                <p class="lead">Noticias, música, fotos y fechas de tour. Aquí puedes ver nuestros álbumes, conciertos y
+                    aliens...?</p>
+                <a href="{{ url_for('discografia') }}" class="btn btn-outline-danger me-2">Ver discografía</a>
+                <a href="{{ url_for('tour') }}" class="btn btn-outline-danger">Fechas pasadas</a>
+            </div>
+            <div class="col-md-4 text-center">
+                {% if albums and albums[0].image %}
+                    <img src="{{ url_for('static', filename=albums[0].image) }}" alt="{{ albums[0].name }}"
+                         class="img-fluid rounded">
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <h3>Próximos conciertos (somos imposibles de rastrear)</h3>
+            {% if tour %}
+                <ul class="list-group">
+                    {% for f in tour[:3] %}
+                        <li class="list-group-item dark-card d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>{{ f.date }}</strong> — {{ f.city }}<br>
+                                <small>{{ f.venue }}</small>
+                            </div>
+                            <div>
+                                {% if f.tickets %}
+                                    <a class="btn btn-sm btn-outline-danger" href="{{ f.tickets }}" target="_blank">Entradas</a>{% else %}
+                                    <span class="text-muted small">Sin link</span>{% endif %}
+                            </div>
+                        </li>
+                    {% endfor %}
+                </ul>
+                <a href="{{ url_for('tour') }}" class="btn btn-outline-danger mt-2">Ver todas las fechas</a>
+            {% else %}
+                <p>No hay fechas programadas aún.</p>
+            {% endif %}
+        </div>
+
+        <div class="col-md-6">
+            <h3>Galería</h3>
+            {% if galeria %}
+                <div class="row g-2">
+                    {% for item in galeria[:4] %}
+                        <div class="col-6">
+                            {% if item.type == 'foto' %}
+                                <a href="{{ url_for('galeria') }}"><img src="{{ url_for('static', filename=item.src) }}"
+                                                                        alt="{{ item.caption }}"
+                                                                        class="img-fluid rounded"></a>
+                            {% elif item.type == 'video' %}
+                                <a href="{{ url_for('galeria') }}">
+                                    <div class="ratio ratio-16x9">
+                                        <video src="{{ url_for('static', filename=item.src) }}"
+                                               preload="metadata"></video>
+                                    </div>
+                                </a>
+                            {% endif %}
+                        </div>
+                    {% endfor %}
+                </div>
+                <a href="{{ url_for('galeria') }}" class="btn btn-outline-danger mt-2">Ir a la galería</a>
+            {% else %}
+                <p>No hay imágenes ni videos aún.</p>
+            {% endif %}
+        </div>
+    </div>
+{% endblock %}

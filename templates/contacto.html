@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Red Vox{% endblock %}
+{% block content %}
+    <h1 class="hero p-3 mb-4">Contacto</h1>
+
+    <div class="row">
+        <div class="col-md-6">
+            <form method="post" action="#" novalidate>
+                <div class="mb-3">
+                    <label class="form-label">Nombre</label>
+                    <input class="form-control" name="name" placeholder="Tu nombre">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input class="form-control" type="email" name="email" placeholder="tu@ejemplo.com">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Mensaje</label>
+                    <textarea class="form-control" name="message" rows="4"
+                              placeholder="Escribe tu mensaje..."></textarea>
+                </div>
+                <button class="btn btn-outline-danger" type="submit">Enviar</button>
+            </form>
+        </div>
+
+        <div class="col-md-6">
+            <h5>Redes sociales</h5>
+            {% if redes %}
+                <ul class="list-unstyled">
+                    {% for name, link in redes.items() %}
+                        <li><a class="social" href="{{ link }}" target="_blank">{{ name }}</a></li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p>Síguenos en: <a class="social" href="#">Facebook</a>, <a class="social" href="#">Instagram</a>, <a
+                        class="social" href="#">YouTube</a></p>
+            {% endif %}
+
+            <h5 class="mt-4">Datos</h5>
+            <p class="small">Email: redvox@gmail.com<br>Teléfono: +52 123 456 7890</p>
+        </div>
+    </div>
+{% endblock %}

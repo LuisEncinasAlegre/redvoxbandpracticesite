@@ -1,0 +1,446 @@
+{
+  "albumes": [
+    {
+      "albumid": 1,
+      "name": "What Could Go Wrong",
+      "image": "img/WhatCouldGoWrong.jpg"
+    },
+    {
+      "albumid": 2,
+      "name": "Another Light",
+      "image": "img/Another_Light.jpg"
+    },
+    {
+      "albumid": 3,
+      "name": "Kerosene",
+      "image": "img/Kerosene.jpg"
+    },
+    {
+      "albumid": 4,
+      "name": "Realign",
+      "image": "img/Realign.jpg"
+    },
+    {
+      "albumid": 5,
+      "name": "Visions And Afterthoughts",
+      "image": "img/Visions_And_Afterthoughts.png"
+    },
+    {
+      "albumid": 6,
+      "name": "Retcon",
+      "image": "img/Retcon.jpg"
+    }
+  ],
+  "canciones": [
+    {
+      "songid": 1,
+      "songname": "There She Goes",
+      "albumid": 1
+    },
+    {
+      "songid": 2,
+      "songname": "Atom Bomb",
+      "albumid": 1
+    },
+    {
+      "songid": 3,
+      "songname": "We Had a Little Talk",
+      "albumid": 1
+    },
+    {
+      "songid": 4,
+      "songname": "Back to School",
+      "albumid": 1
+    },
+    {
+      "songid": 5,
+      "songname": "Telephone",
+      "albumid": 1
+    },
+    {
+      "songid": 6,
+      "songname": "The Wrong Side of History",
+      "albumid": 1
+    },
+    {
+      "songid": 7,
+      "songname": "Along the Way",
+      "albumid": 1
+    },
+    {
+      "songid": 8,
+      "songname": "Hazy",
+      "albumid": 1
+    },
+    {
+      "songid": 9,
+      "songname": "Job in the City",
+      "albumid": 1
+    },
+    {
+      "songid": 10,
+      "songname": "She Missed the Beat",
+      "albumid": 1
+    },
+    {
+      "songid": 11,
+      "songname": "Ghost Page",
+      "albumid": 1
+    },
+    {
+      "songid": 12,
+      "songname": "Long Lonely Night",
+      "albumid": 1
+    },
+    {
+      "songid": 13,
+      "songname": "In a Dream",
+      "albumid": 1
+    },
+    {
+      "songid": 14,
+      "songname": "Another Light",
+      "albumid": 2
+    },
+    {
+      "songid": 15,
+      "songname": "Settle for Less",
+      "albumid": 2
+    },
+    {
+      "songid": 16,
+      "songname": "Memories Lie",
+      "albumid": 2
+    },
+    {
+      "songid": 17,
+      "songname": "Tell Me",
+      "albumid": 2
+    },
+    {
+      "songid": 18,
+      "songname": "I'm So Happy",
+      "albumid": 2
+    },
+    {
+      "songid": 19,
+      "songname": "I'm So Sad",
+      "albumid": 2
+    },
+    {
+      "songid": 20,
+      "songname": "Memento Mori",
+      "albumid": 2
+    },
+    {
+      "songid": 21,
+      "songname": "From the Stars",
+      "albumid": 2
+    },
+    {
+      "songid": 22,
+      "songname": "Rub Your Eyes",
+      "albumid": 2
+    },
+    {
+      "songid": 23,
+      "songname": "Reno",
+      "albumid": 2
+    },
+    {
+      "songid": 24,
+      "songname": "In The Garden",
+      "albumid": 2
+    },
+    {
+      "songid": 25,
+      "songname": "Forgive and Forget",
+      "albumid": 2
+    },
+    {
+      "songid": 26,
+      "songname": "Burn a Picture",
+      "albumid": 2
+    },
+    {
+      "songid": 27,
+      "songname": "Define Me",
+      "albumid": 3
+    },
+    {
+      "songid": 28,
+      "songname": "Foot In The Door",
+      "albumid": 3
+    },
+    {
+      "songid": 29,
+      "songname": "Kerosene",
+      "albumid": 3
+    },
+    {
+      "songid": 30,
+      "songname": "Running To Forget",
+      "albumid": 3
+    },
+    {
+      "songid": 31,
+      "songname": "Never Gonna Win",
+      "albumid": 3
+    },
+    {
+      "songid": 32,
+      "songname": "Heavy Little Heart",
+      "albumid": 3
+    },
+    {
+      "songid": 33,
+      "songname": "Leave Me Alone",
+      "albumid": 3
+    },
+    {
+      "songid": 34,
+      "songname": "Why Die On A Hill",
+      "albumid": 3
+    },
+    {
+      "songid": 35,
+      "songname": "Hungry Ghost",
+      "albumid": 3
+    },
+    {
+      "songid": 36,
+      "songname": "Cemetary Window",
+      "albumid": 3
+    },
+    {
+      "songid": 37,
+      "songname": "Why Can't This Be Easy",
+      "albumid": 4
+    },
+    {
+      "songid": 38,
+      "songname": "Reeling From The Rafters",
+      "albumid": 4
+    },
+    {
+      "songid": 39,
+      "songname": "The Reason This Is Happening",
+      "albumid": 4
+    },
+    {
+      "songid": 40,
+      "songname": "Apathetic Empathy",
+      "albumid": 4
+    },
+    {
+      "songid": 41,
+      "songname": "Be Someone Forever",
+      "albumid": 4
+    },
+    {
+      "songid": 42,
+      "songname": "Ozymandias",
+      "albumid": 4
+    },
+    {
+      "songid": 43,
+      "songname": "Far Away",
+      "albumid": 4
+    },
+    {
+      "songid": 44,
+      "songname": "Return The Call",
+      "albumid": 4
+    },
+    {
+      "songid": 45,
+      "songname": "I Don't Mean To Complain",
+      "albumid": 4
+    },
+    {
+      "songid": 46,
+      "songname": "Anesthesia",
+      "albumid": 4
+    },
+    {
+      "songid": 47,
+      "songname": "Better On The Outside",
+      "albumid": 4
+    },
+    {
+      "songid": 48,
+      "songname": "Closer Now",
+      "albumid": 4
+    },
+    {
+      "songid": 49,
+      "songname": "Pale Blue Dot",
+      "albumid": 4
+    },
+    {
+      "songid": 50,
+      "songname": "Visions & Afterthoughts",
+      "albumid": 5
+    },
+    {
+      "songid": 51,
+      "songname": "Middle of the Street",
+      "albumid": 5
+    },
+    {
+      "songid": 52,
+      "songname": "The Temple",
+      "albumid": 5
+    },
+    {
+      "songid": 53,
+      "songname": "Choking on the Spite",
+      "albumid": 5
+    },
+    {
+      "songid": 54,
+      "songname": "Elassar",
+      "albumid": 5
+    },
+    {
+      "songid": 55,
+      "songname": "There's a Place",
+      "albumid": 5
+    },
+    {
+      "songid": 56,
+      "songname": "Winning the Most",
+      "albumid": 5
+    },
+    {
+      "songid": 57,
+      "songname": "All About a Feeling",
+      "albumid": 5
+    },
+    {
+      "songid": 58,
+      "songname": "I'll Know",
+      "albumid": 5
+    },
+    {
+      "songid": 59,
+      "songname": "There's a Time",
+      "albumid": 5
+    },
+    {
+      "songid": 60,
+      "songname": "Eminence",
+      "albumid": 5
+    },
+    {
+      "songid": 61,
+      "songname": "Playing By The Rules",
+      "albumid": 5
+    },
+    {
+      "songid": 62,
+      "songname": "Almost a Stranger",
+      "albumid": 5
+    },
+    {
+      "songid": 63,
+      "songname": "Jumped the Gun",
+      "albumid": 5
+    },
+    {
+      "songid": 64,
+      "songname": "Traces",
+      "albumid": 5
+    },
+    {
+      "songid": 65,
+      "songname": "Saturnine",
+      "albumid": 5
+    },
+    {
+      "songid": 66,
+      "songname": "Keep It Together",
+      "albumid": 5
+    },
+    {
+      "songid": 67,
+      "songname": "Forgetter",
+      "albumid": 5
+    },
+    {
+      "songid": 68,
+      "songname": "The Sound You Make",
+      "albumid": 5
+    },
+    {
+      "songid": 69,
+      "songname": "As Long As I Can Dream",
+      "albumid": 5
+    },
+    {
+      "songid": 70,
+      "songname": "Reminds me...",
+      "albumid": 6
+    },
+    {
+      "songid": 71,
+      "songname": "Rember",
+      "albumid": 6
+    },
+    {
+      "songid": 72,
+      "songname": "Crony",
+      "albumid": 6
+    },
+    {
+      "songid": 73,
+      "songname": "The New Flesh",
+      "albumid": 6
+    },
+    {
+      "songid": 74,
+      "songname": "AV",
+      "albumid": 6
+    },
+    {
+      "songid": 75,
+      "songname": "Brother",
+      "albumid": 6
+    },
+    {
+      "songid": 76,
+      "songname": "Over A Life",
+      "albumid": 6
+    },
+    {
+      "songid": 77,
+      "songname": "Long Ago",
+      "albumid": 6
+    },
+    {
+      "songid": 78,
+      "songname": "Real Or Not",
+      "albumid": 6
+    },
+    {
+      "songid": 79,
+      "songname": "The Time It Slipped Away",
+      "albumid": 6
+    },
+    {
+      "songid": 80,
+      "songname": "Memory Loss",
+      "albumid": 6
+    },
+    {
+      "songid": 81,
+      "songname": "Headed Underground",
+      "albumid": 6
+    },
+    {
+      "songid": 82,
+      "songname": "A Sort Of Goodbye",
+      "albumid": 6
+    }
+  ]
+}

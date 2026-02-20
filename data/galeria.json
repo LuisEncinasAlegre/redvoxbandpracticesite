@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "type": "foto",
+      "src": "img/vinny.jpg",
+      "caption": "Vocalista principal Vinny"
+    },
+    {
+      "id": 2,
+      "type": "foto",
+      "src": "img/concert1.jpg",
+      "caption": "Concierto en vivo"
+    },
+    {
+      "id": 3,
+      "type": "foto",
+      "src": "img/alien.jpg",
+      "caption": "Alien captado en cámara"
+    },
+    {
+      "id": 4,
+      "type": "foto",
+      "src": "img/alien2.jpg",
+      "caption": "Gnorts siendo grabado"
+    },
+    {
+      "id": 5,
+      "type": "foto",
+      "src": "img/alien3.jpg",
+      "caption": "Super Magfest"
+    },
+    {
+      "id": 6,
+      "type": "video",
+      "src": "vid/forgetter.mp4",
+      "caption": "Forgetter"
+    }
+  ]
+}

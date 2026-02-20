@@ -1,0 +1,25 @@
+{
+  "fechas": [
+    {
+      "id": 1,
+      "date": "2025-12-19",
+      "city": "Baltimore, MD, US",
+      "venue": "Ottobar",
+      "tickets": "https://www.setlist.fm/setlist/red-vox/2025/ottobar-baltimore-md-7b4fca08.html"
+    },
+    {
+      "id": 2,
+      "date": "2025-06-21",
+      "city": "Jersey City, NY, US",
+      "venue": "White Eagle Hall",
+      "tickets": "https://www.setlist.fm/setlist/red-vox/2025/white-eagle-hall-jersey-city-nj-43444b77.html"
+    },
+    {
+      "id": 3,
+      "date": "2025-04-11",
+      "city": "New York, NY, US",
+      "venue": "Baker Falls",
+      "tickets": "https://www.setlist.fm/setlist/red-vox/2025/baker-falls-new-york-ny-23592cab.html"
+    }
+  ]
+}
